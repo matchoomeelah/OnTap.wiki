@@ -37,3 +37,42 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent Toasts.
       * So that I can easily log out to keep my information secure
+
+
+## Breweries
+
+
+## Beers
+
+### Create a Beer
+
+* As a logged in user, I want to be able to add a new Beer to the website
+  * When I'm on the `/beer/new-beer page`:
+    * I can specify the Beer name, Brewery name, ABV, IBU, style, and description of the Beer
+    * So that I and others can share their experience with this Beer through Check-In's, as well as view others' experiences with the Beer
+
+
+### View a Beer
+* As a logged in _or_ logged out user, I would like to be able to view the details of a specific beer, as well as view others' experiences with the Beer.
+* As a logged in _or_ logged out user, I would like to be able to view a general listing of the most recently drank beers, through a Trending Beers button at the top of my screen
+* As a logged in user, I would like to be able to view Beers that I have drank through a button labeled Beer History
+* As a logged in user I would like to be able to submit a Check-In form detailing my experience drinking the beer
+  * So I can share my thoughts and opinions with my friends and the greater community
+
+
+### Update a Beer
+* As a logged in user, I would like to be able to edit the information for a Beer that I have added to the website.
+
+
+
+## Check-Ins
+
+
+## Comments 
+
+
+## Toasts/Likes
+
+
+## Friends
+
