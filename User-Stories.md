@@ -44,6 +44,16 @@
 ### Create a Brewery
 
 * As a logged in user, I want to be able to add my own brewery to the website.
+  * When I'm on the `/breweries/new-brewery` page:
+    * I can specify the name, type, address, logo image, description, and website url of the Brewery
+    
+
+### View a Brewery
+* As a logged in _or_ logged out user, I would like to be able to view the details of a specific brewery
+  * When I'm on the `/breweries/:brewery_id` page:
+    * I can view the details of the specific Brewery, as well as any photos or Check-In's associated with the Brewery
+* As a logged in _or_ logged out user, I would like to be able to view a general listing of all breweries, through a Breweries button at the top of my screen
+
   
 
 ## Beers
@@ -58,7 +68,7 @@
 
 ### View a Beer
 * As a logged in _or_ logged out user, I would like to be able to view the details of a specific beer, as well as view others' experiences with the Beer.
-* As a logged in _or_ logged out user, I would like to be able to view a general listing of the most recently drank beers, through a Browse button at the top of my screen
+* As a logged in _or_ logged out user, I would like to be able to view a general listing of all beers, through a Beers button at the top of my screen
 * As a logged in user, I would like to be able to view Beers that I have drank through a button labeled Beer History
 * As a logged in user I would like to be able to submit a Check-In form detailing my experience drinking the beer
   * So I can share my thoughts and opinions with my friends and the greater community
