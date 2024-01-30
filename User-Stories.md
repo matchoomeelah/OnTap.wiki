@@ -92,14 +92,14 @@
 ### Create a Beer
 
 * As a logged in user, I want to be able to add a new Beer to the website.
-  * When I'm on the `/beer/new-beer page`:
+  * When I'm on the `/beers/new-beer page`:
     * I can specify the Beer name, Brewery name, ABV, IBU, style, and description of the Beer
       * So that I and others can share our experience with this Beer through Check-In's, as well as view others' experiences with the Beer
 
 
 ### View a Beer
 * As a logged in _or_ logged out user, I would like to be able to view the details of a specific Beer, as well as view others' experiences with the Beer.
-  * When I'm on the `breweries/:brewery_id/beer/beer_id` page
+  * When I'm on the `breweries/:brewery_id/beers/beer_id` page
     * I can see the details of the specific Beer 
       * So that I can decide if I want to try the Beer
 
@@ -109,7 +109,7 @@
       * So that I can see which Beers are trending and discover new Breweries/Beers
 
 * As a logged in _or_ logged out user, I would like to be able to view a listing of the Beers associated with a certain Brewery.
-  * When I'm on the `/breweries/brewery_id/beer` page:
+  * When I'm on the `/breweries/brewery_id/beers` page:
     * I can see a list of all Beers associated with the specified Brewery
       * So that I can discover the beers this Brewery produces
 
@@ -127,7 +127,7 @@
 
 ### Update a Beer
 * As a logged in user, I would like to be able edit the details of Beers I have created through an "Edit" button.
-  * When I'm on the `breweries/:brewery_id/beer/beer_id` page, or viewing all of my created Beers at `beers/current`:
+  * When I'm on the `breweries/:brewery_id/beers/beer_id` page, or viewing all of my created Beers at `beers/current`:
     * I can click "Edit" to make permanent changes to Beers that I have created.
       * So that I can make any necessary updates to my Beer's information.  
 
