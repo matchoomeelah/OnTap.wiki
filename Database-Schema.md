@@ -1,1 +1,1 @@
-<img width="1121" alt="Screenshot 2024-01-29 at 7 29 58 PM" src="https://github.com/matchoomeelah/OnTap/assets/10554865/1597df4a-45a3-4e8d-b3a6-7e5f0a3b01a1">
+<img width="1044" alt="Screenshot 2024-01-29 at 11 17 25 PM" src="https://github.com/matchoomeelah/OnTap/assets/10554865/c3f6bd73-4ad3-4fd2-b365-d5868b39341e">
