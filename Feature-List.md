@@ -13,3 +13,11 @@ OnTap, a clone of the website Untappd, is meant to be a central hub for beer lov
 ## CheckIns
 * Logged in users can create, view, edit and delete their CheckIns
 * Logged out users can view other users' CheckIns
+
+## Comments
+
+## Toasts/Likes
+
+## Friends
+
+## Lists
