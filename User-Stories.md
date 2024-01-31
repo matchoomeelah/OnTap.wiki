@@ -61,7 +61,7 @@
       * So that I can see which Breweries are trending and discover new Breweries/Beers
 
 * As a logged in user _or_ logged out user, I would like to be able to view Breweries that another user or I have Checked-In for through a button labeled "Breweries" on their profile page.
-  * When I'm on the `/users/:user_id/beers` page:
+  * When I'm on the `/users/:user_id/breweries` page:
     * I can see a list of all Breweries a user has Checked-In for
       * So that I can review what Breweries the user has tried in the past
 
