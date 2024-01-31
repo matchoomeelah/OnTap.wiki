@@ -44,7 +44,7 @@
 ### Create a Brewery
 
 * As a logged in user, I want to be able to add my own brewery to the site.
-  * When I'm on the `/breweries/new-brewery` page:
+  * When I'm on the `/breweries/new` page:
     * I can specify the name, type, address, logo image, description, and website url of the Brewery
       * So that this Brewery is accessible to other users
     
@@ -92,7 +92,7 @@
 ### Create a Beer
 
 * As a logged in user, I want to be able to add a new Beer to the website.
-  * When I'm on the `/beers/new-beer page`:
+  * When I'm on the `/beers/new page`:
     * I can specify the Beer name, Brewery name, ABV, IBU, style, and description of the Beer
       * So that I and others can share our experience with this Beer through Check-In's, as well as view others' experiences with the Beer
 
