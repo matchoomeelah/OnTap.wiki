@@ -143,7 +143,27 @@
 
 ### Create a Check-In
 * As a logged in user I would like to be able to submit a Check-In form detailing my experience drinking the beer.
-  * So I can share my thoughts and opinions with my friends and the greater community
+  * When I'm on the `/beers/:beer_id` page:
+    * I can click a button below the beer description that reads "Check In!" that opens the Check-In form modal
+      * So I can share my thoughts and opinions with my friends and the greater community
+
+### Read Check-Ins
+* As a logged in or logged out user I would like to be able to view all Check-Ins for a specific beer
+  * When I'm on the `/beers/:beer_id` page:
+    * I can view a feed of the most recent Check-Ins for the beer
+      * So I can see which users have tried this beer and their thoughts on it
+
+* As a logged in user I can see all of my own and others' past Check-Ins
+  * When I'm on the `/users/:user_id` page:
+    * I can view a feed of the user's recent Check-Ins
+
+### Delete a Check-In
+* As a logged in user I would like to be able to delete any Check-Ins I have made
+  * When I'm on the `/users/:user_id` or the `/beers/:beer_id` page:
+    * I can click a "delete" option on any of my Check-Ins
+      * So I can remove any errant Check-Ins or Check-Ins I no longer wish to be public
+
+
 
 ## Comments 
 
