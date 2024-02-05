@@ -5,8 +5,8 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` modal:
-    * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
+  * When I'm on the sign-up modal:
+    * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -26,8 +26,8 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on the `/login` modal to allow me to visit the site as a guest without signing up.
-  * When I'm on the `/login` modal:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the login and sign-up modal to allow me to visit the site as a guest without signing up.
+  * When I'm on the login or sign-up modal:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -35,8 +35,8 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent Toasts.
-      * So that I can easily log out to keep my information secure
+    * I can log out of my account and be redirected to the landing page.
+      * So that I can easily log out to keep my information secure.
 
 
 ## Breweries
