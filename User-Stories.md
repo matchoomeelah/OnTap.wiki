@@ -114,7 +114,7 @@
 
 ### View a Beer
 * As a logged in _or_ logged out user, I would like to be able to view the details of a specific Beer, as well as view others' experiences with the Beer.
-  * When I'm on the `/beers/beer_id` page
+  * When I'm on the `/beers/:beer_id` page
     * I can see the details of the specific Beer 
       * So that I can decide if I want to try the Beer
 
@@ -124,7 +124,7 @@
       * So that I can see which Beers are trending and discover new Breweries/Beers
 
 * As a logged in _or_ logged out user, I would like to be able to view a listing of the Beers associated with a certain Brewery.
-  * When I'm on the `/breweries/brewery_id` page:
+  * When I'm on the `/breweries/:brewery_id` page:
     * I can see a list of all Beers associated with the specified Brewery
       * So that I can discover the beers this Brewery produces
 
