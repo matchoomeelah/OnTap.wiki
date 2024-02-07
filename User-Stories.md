@@ -138,7 +138,7 @@
   
 
 ### Update a Beer
-* As a logged in user, I would like to be able edit the details of Beers I have created through an "Edit" button.
+* As a logged in user, I would like to be able to edit the details of Beers I have created through an "Edit" button.
   * When I'm viewing all of my created Beers at `/users/:user_id`:
     * I can click "Edit" to make permanent changes to Beers that I have created.
       * So that I can make any necessary updates to my Beer's information.  
@@ -178,12 +178,53 @@
 
 
 ## Comments 
+### Create a Comment
+* As a logged in user I would like to be able to submit a Comment form to reply to my own or another user's Check-In
+  * When I'm on the `/beers/:beer_id` or the `/users/:user_id` page:
+    * I can click an "Add Comment" button on a Check In
+      * So I can interact with my fellow users
+
+### Read Comments
+* As a logged in _or_ logged out user I would like to be able to view all Comments on all Check-Ins
+  * When I'm on the `/beers/:beer_id` page:
+    * I can click a "Show Comments" button on a Check In
+      * So I can see what other users have to say about Check-Ins
+
+### Update Comment
+* As a logged in user I would like to be able to edit the content of my Comments
+  * When I'm on the `/beers/:beer_id` page and there is a Comment that belongs to me:
+    * I can click an "Edit" button on my Comment
+      * So that I can fix any mistakes I made in my Comment
+
+### Delete Comment
+* As a logged in user I would like to be able to delete my Comments
+  * When I'm on the `/beers/:beer_id` page and there is a Comment that belongs to me:
+    * I can click a "Delete" button on my Comment
+      * So that I can remove any Comments I no longer wish to exist on the OnTap website
 
 
-## Toasts/Likes
+## Cheers (Likes)
+
+### Create a Cheer
+* As a logged in user I would like to be able to Cheer another user on their Check In
+  * When I'm on the `/beers/:beer_id` or the `/users/:user_id` page:
+    * I can click a "Cheers!" button on a Check-In
+      * So that I can let another user know I like their activity
+      
+### Read Cheers
+* As a logged in _or_ logged out user I would like to be able to view how many Cheers a Check In has, and who has given the Cheers
+  * When I'm on the `/beers/:beer_id` or the `/users/:user_id` page:
+    * I can see on each Check-In how many Cheers each Check-In has
+    * I can click a button to show who has given Cheers to a Check-In
+      * So that I can see how popular a Check-In is
+
+### Delete a Cheer
+* As a logged in user I would like to be able to undo my Cheers to another user on their Check In
+  * When I'm on the `/beers/:beer_id` or the `/users/:user_id` page:
+    * I can click a "Cheers!" button on a Check-In that I have given Cheers
+      * So that I can undo any errant Cheers
 
 
 ## Friends
-
 
 ## Lists
