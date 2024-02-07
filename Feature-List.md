@@ -3,6 +3,8 @@
 OnTap, a clone of the website Untappd, is meant to be a central hub for beer lovers to get information on the beers they love, and interact with other members of the beer community.
 
 ## Users
+* Users can sign up for a new account
+* Users can log in and log out of their created account
 * Logged in and Logged out users can view all users' profile pages
 
 ## Breweries
