@@ -18,7 +18,9 @@ OnTap, a clone of the website Untappd, is meant to be a central hub for beer lov
 * Logged in users can create, view, edit and delete their Comments
 * Logged out users can view other users' Comments
 
-## Toasts/Likes
+## Cheers (Likes)
+* Logged in users can create, view, and delete their Cheers
+* Logged out users can view other users' Comments
 
 ## Friends
 
